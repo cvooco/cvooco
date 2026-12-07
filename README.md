@@ -1,5 +1,3 @@
-<img src="assets/header.svg" alt="Coco Lei — Behavioral data, thoughtful products, useful software." width="100%" />
-
 # Hi, I'm Coco 👋
 
 I'm **Wangyawen (Coco) Lei**, a **Behavioral and Social Data Science** student at **The University of Texas at Austin**, graduating in **June 2028**.
